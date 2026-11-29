@@ -104,4 +104,6 @@ Open http://127.0.0.1:8000/. The staging script requires a new or empty output d
 
 Check the regression and Pages deployment workflows, then verify that the public index, Teletext, Studio B, reading edition and methodology return HTTP 200 and their versioned assets carry the expected short commit. A merged commit is not itself a successful deployment. Test the live viewer separately: source screenshot delivery, media playback and physical-device accessibility are not proven by successful HTTP responses or fixture tests.
 
+For sharing previews, inspect the raw HTML at `https://gnomeman4201.github.io/Off-Brand/` without executing JavaScript and confirm the canonical, Open Graph and Twitter tags point to that URL and `https://gnomeman4201.github.io/Off-Brand/social-preview.png`. Confirm the image returns HTTP 200 as a 1200 × 630 PNG, then refresh a social platform's link preview if it has cached an older card.
+
 Do not visit reported targets during checks. Review commercial frames and captions before adding media. Withdrawn material must not appear in commercials, posters or other public assets. The source audit and publishing workflows remain subject to the reuse authorization and editorial gates above.
